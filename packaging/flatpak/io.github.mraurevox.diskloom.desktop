@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Diskloom
+Comment=Visualize space used per installed game
+Exec=mraurevox-diskloom
+Icon=io.github.mraurevox.diskloom
+Terminal=false
+Type=Application
+Categories=Utility;Game;
+StartupNotify=true

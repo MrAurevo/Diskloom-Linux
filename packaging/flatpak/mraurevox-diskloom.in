@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export PYTHONPATH="/app/share/diskloom:/app/share${PYTHONPATH:+:$PYTHONPATH}"
+cd /app/share/diskloom
+exec python3 /app/share/diskloom/main.py "$@"
