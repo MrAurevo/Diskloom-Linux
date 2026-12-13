@@ -1,4 +1,4 @@
-# Diskloom 1.1.1
+# Diskloom 1.2.0
 
 First release from the standalone `Diskloom-Linux` repository. Flatpak only: download
 `io.github.mraurevox.diskloom.flatpak`, check its SHA-256, then
@@ -8,6 +8,9 @@ Same application ID as before (`io.github.mraurevox.diskloom`): your settings an
 
 ## Changes
 
+- New app icon (SVG, with 128/256/512 px PNG).
+- Sidebar: rows are always repainted (avoids drawing trails with GTK 4.24 GPU renderers).
+- README: the app is marked as beta.
 - A scan error no longer leaves the page stuck.
 - The update check (manual, or at startup if you turn it on; off by default) now looks at the
   releases of `Mr-Aurevo-X/Diskloom-Linux`.
