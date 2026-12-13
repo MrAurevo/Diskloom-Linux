@@ -73,7 +73,12 @@ class DiskPage(Gtk.Box):
                 self._list.append(row)
 
         def thread_main() -> None:
-            entries = work()
+            try:
+                entries = work()
+            except Exception as exc:  # noqa: BLE001 — never leave the spinner running
+                GLib.idle_add(self._spinner.stop)
+                GLib.idle_add(self._status.set_text, str(exc))
+                return
             GLib.idle_add(done, entries)
 
         threading.Thread(target=thread_main, daemon=True).start()
