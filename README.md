@@ -1,5 +1,7 @@
 # Diskloom
 
+> **Beta** — this app is still in beta: expect bugs and changes. Please report issues.
+
 See where your disk space goes: size per game and per Steam library.
 
 [![Latest release](https://img.shields.io/github/v/release/Mr-Aurevo-X/Diskloom-Linux?style=flat-square&label=&color=e53935)](https://github.com/Mr-Aurevo-X/Diskloom-Linux/releases)
