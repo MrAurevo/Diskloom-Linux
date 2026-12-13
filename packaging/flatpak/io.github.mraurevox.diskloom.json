@@ -29,7 +29,10 @@
         "install -Dm755 packaging/flatpak/mraurevox-diskloom.in ${FLATPAK_DEST}/bin/mraurevox-diskloom",
         "install -Dm644 packaging/flatpak/io.github.mraurevox.diskloom.desktop ${FLATPAK_DEST}/share/applications/io.github.mraurevox.diskloom.desktop",
         "install -Dm644 packaging/flatpak/io.github.mraurevox.diskloom.metainfo.xml ${FLATPAK_DEST}/share/metainfo/io.github.mraurevox.diskloom.metainfo.xml",
-        "install -Dm644 packaging/flatpak/io.github.mraurevox.diskloom.png ${FLATPAK_DEST}/share/icons/hicolor/128x128/apps/io.github.mraurevox.diskloom.png"
+        "install -Dm644 packaging/flatpak/io.github.mraurevox.diskloom.png ${FLATPAK_DEST}/share/icons/hicolor/128x128/apps/io.github.mraurevox.diskloom.png",
+        "install -Dm644 packaging/flatpak/io.github.mraurevox.diskloom-256.png ${FLATPAK_DEST}/share/icons/hicolor/256x256/apps/io.github.mraurevox.diskloom.png",
+        "install -Dm644 packaging/flatpak/io.github.mraurevox.diskloom-512.png ${FLATPAK_DEST}/share/icons/hicolor/512x512/apps/io.github.mraurevox.diskloom.png",
+        "install -Dm644 packaging/flatpak/io.github.mraurevox.diskloom.svg ${FLATPAK_DEST}/share/icons/hicolor/scalable/apps/io.github.mraurevox.diskloom.svg"
       ],
       "sources": [
         {
