@@ -8,6 +8,10 @@ See where your disk space goes: size per game and per Steam library.
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square)](LICENSE)
 ![Platform: Linux (Flatpak)](https://img.shields.io/badge/platform-Linux%20%7C%20Flatpak-informational?style=flat-square)
 
+![Diskloom: main window](docs/screenshots/diskloom.png)
+
+*Main window. Example screenshot: all the data shown is made up, nothing in it is real.*
+
 ## Features
 
 - Size of each installed game and of its Proton prefix, largest first.
