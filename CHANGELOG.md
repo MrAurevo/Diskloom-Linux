@@ -1,5 +1,9 @@
 # Changelog — Diskloom
 
+## Unreleased
+
+- Settings: changing page or language no longer overwrites what a page has just saved.
+
 ## 1.2.0 — 2026-12-13
 
 First release from the standalone `Diskloom-Linux` repository.
